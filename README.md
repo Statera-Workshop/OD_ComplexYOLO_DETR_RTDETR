@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-od_complexyolo_detr_rtdetr)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # OD_ComplexYOLO_DETR_RTDETR
 
 **RTDETR - ComplexYOLO track - training and test evaluation**
